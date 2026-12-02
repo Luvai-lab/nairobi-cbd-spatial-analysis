@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# GIS and geospatial datasets
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qix
+*.tif
+*.tiff
+*.img
+*.vrt
+*.aux.xml
+*.geojson
+*.gdb/
+
+# GIS temporary and backup files
+*.gpkg-wal
+*.gpkg-shm
+*.qmd
+*.qgz~
+*.qgs~
